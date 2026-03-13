@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Gallery | Custom Elegance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>NIRO FASHION</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/gallery" class="active">Gallery</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="gallery-header" class="page-header">
+            <h2>Our Work</h2>
+            <p>Explore our collection of custom-tailored dresses, from elegant evening gowns to everyday wear.</p>
+        </section>
+
+        <section id="photo-gallery">
+            <div class="gallery-grid">
+                
+                {% for img in images %}
+                <div class="gallery-item">
+                    <img src="{{ img['filename'] }}" alt="Dress">
+                </div>
+                {% endfor %}
+
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/dress1.jpg') }}" alt="Gallery Image 1">
+                </div>
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/dress2.jpg') }}" alt="Gallery Image 2">
+                </div>
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/dress3.jpg') }}" alt="Gallery Image 3">
+                </div>
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery1.jpg') }}" alt="Gallery Image 4">
+                </div>
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery2.jpg') }}" alt="Gallery Image 5">
+                </div>
+                <div class="gallery-item">
+                    <img src="{{ url_for('static', filename='images/gallery3.jpg') }}" alt="Gallery Image 6">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Custom Elegance. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>

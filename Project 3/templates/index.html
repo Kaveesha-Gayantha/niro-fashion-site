@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIRO FASHION | Tailoring & Dressmaking</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>NIRO FASHION</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/" class="active">Home</a></li>
+                <li><a href="/gallery">Gallery</a></li>
+                <li><a href="/services">Services</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h2>Custom Designs, Tailored Just For You</h2>
+                <p>Experience the perfect fit with our bespoke dressmaking services.</p>
+                <a href="/contact" class="btn">Book a Consultation</a>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>Welcome to Custom Elegance</h2>
+            <p>We specialize in creating beautiful, custom-made clothing that perfectly fits your style and body. Every stitch is made with love and attention to detail.</p>
+        </section>
+
+        <section id="featured">
+            <h2>Our Latest Creations</h2>
+            <div class="grid-container">
+                <div class="card">
+                    <img src="{{ url_for('static', filename='images/dress1.jpg') }}" alt="Evening Gown">
+                    <h3>Evening Gown</h3>
+                    <p>Elegant and custom-fitted evening wear.</p>
+                </div>
+                <div class="card">
+                    <img src="{{ url_for('static', filename='images/dress2.jpg') }}" alt="Casual Wear">
+                    <h3>Casual Wear</h3>
+                    <p>Comfortable everyday designs made for you.</p>
+                </div>
+                <div class="card">
+                    <img src="{{ url_for('static', filename='images/dress3.jpg') }}" alt="Bridal Wear">
+                    <h3>Bridal Wear</h3>
+                    <p>Your dream dress for your special day.</p>
+                </div>
+            </div>
+            <a href="/gallery" class="btn-secondary">View Full Gallery</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Custom Elegance. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | Custom Elegance</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>NIRO FASHION</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/gallery">Gallery</a></li>
+                <li><a href="/services" class="active">Services</a></li>
+                <li><a href="/contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <h2>Our Services</h2>
+            <p>From custom-designed gowns to perfect alterations, we provide a complete range of bespoke dressmaking services.</p>
+        </section>
+
+        <section id="services-list">
+            <div class="services-container">
+                <div class="service-box">
+                    <h3>Bespoke Dressmaking</h3>
+                    <p>We design and create custom dresses tailored specifically to your measurements and style preferences. Perfect for weddings, parties, and special events.</p>
+                </div>
+                <div class="service-box">
+                    <h3>Professional Alterations</h3>
+                    <p>Got a dress that doesn't fit quite right? We offer expert alteration services to ensure your clothes fit you perfectly.</p>
+                </div>
+                <div class="service-box">
+                    <h3>Bridal Wear</h3>
+                    <p>Make your special day unforgettable with a custom-designed wedding dress or bridesmaid dresses tailored to perfection.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="our-process">
+            <h2>How It Works</h2>
+            <p>Our simple and collaborative process to get your perfect dress.</p>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h4>Consultation</h4>
+                    <p>We discuss your design ideas, fabric choices, and take accurate measurements.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h4>First Fitting</h4>
+                    <p>A mock-up or base dress is prepared for you to try on and adjust the fit.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h4>Final Adjustments</h4>
+                    <p>The dress is completed and any last-minute adjustments are made.</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h4>Delivery</h4>
+                    <p>Your perfectly tailored dress is ready for you to take home and wear!</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Custom Elegance. All Rights Reserved.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+</body>
+</html>
